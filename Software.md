@@ -8,7 +8,7 @@ The PCB supports a 6-pin Tag-Connect TC2030 no-legs cable. The [cable with 10-pi
 
 Download the "numble_bootloader-*.hex" file from the [latest release](https://github.com/joelspadin/NumBLE/releases/latest), then flash it to your NumBLE board using the programmer.
 
-If you have a J-Link, you can use the programmer from Nordic's [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-desktop) tool:
+If you have a J-Link, you can use the programmer tool from [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-desktop):
 
 1. Connect the J-Link to the NumBLE board.
 2. Open nRF Connect Programmer.
