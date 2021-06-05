@@ -1,8 +1,10 @@
 ## Flashing the Bootloader
 
-You will need a programmer so you can flash the bootloader onto the nRF module. IMO, the easiest programmer to use is a J-Link such the [SEGGER J-Link EDU Mini](https://www.adafruit.com/product/3571). Several cheaper options exist, but they may be more difficult to get working. You can find several alternatives on the [nRFMicro Wiki](https://github.com/joric/nrfmicro/wiki/Bootloader). NumBLE uses the same module as nRFMicro, so most of the instructions there apply to NumBLE as well. The main difference is that NumBLE has pads for a Tag-Connect cable, which has much smaller and more tightly spaced pads than the 0.1" pads on the nRFMicro.
+You will need a programmer so you can flash the bootloader onto the nRF module. IMO, the easiest programmer to use is a J-Link such the [SEGGER J-Link EDU Mini](https://www.adafruit.com/product/3571). Cheaper options exist, but they may be more difficult to get working. 
 
-The supports a 6-pin Tag-Connect TC2030 no-legs cable. The [cable with 10-pin micro-connector for Cortex processors](https://www.tag-connect.com/product/tc2030-ctx-nl-6-pin-no-legs-cable-with-10-pin-micro-connector-for-cortex-processors) fits the J-Link EDU Mini. If you don't want to buy an expensive cable, you can try holding wires against (or temporarily soldering them to) the SWD and SWC pins on the nRF52840 module.
+You can find several alternatives and more detailed instructions on the [nRFMicro Wiki](https://github.com/joric/nrfmicro/wiki/Bootloader). NumBLE uses the same module as nRFMicro, so most of the instructions there apply to NumBLE as well. The main difference is that NumBLE has pads for a Tag-Connect cable, which has much smaller and more tightly spaced pads than the 0.1" pads on the nRFMicro.
+
+The PCB supports a 6-pin Tag-Connect TC2030 no-legs cable. The [cable with 10-pin micro-connector for Cortex processors](https://www.tag-connect.com/product/tc2030-ctx-nl-6-pin-no-legs-cable-with-10-pin-micro-connector-for-cortex-processors) fits the J-Link EDU Mini. If you don't want to buy an expensive cable, you can try holding wires against (or temporarily soldering them to) the SWD and SWC pins on the nRF52840 module.
 
 Download the "numble_bootloader-*.hex" file from the [latest release](https://github.com/joelspadin/NumBLE/releases/latest), then flash it to your NumBLE board using the programmer.
 
