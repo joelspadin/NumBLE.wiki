@@ -1,5 +1,3 @@
-Download the "interactive-bom.html" file from the [latest release](https://github.com/joelspadin/NumBLE/releases/latest). This shows where each part goes on the PCB.
-
 I have provided part numbers for finding each part on [LCSC](https://lcsc.com/). These are parts that work, but they are not necessarily the cheapest ones, especially for the generic components like resistors and capacitors.
 
 ## PCB
