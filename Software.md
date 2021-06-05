@@ -1,0 +1,31 @@
+## Flashing the Bootloader
+
+You will need a programmer so you can flash the bootloader onto the nRF module. IMO, the easiest programmer to use is a J-Link such the [SEGGER J-Link EDU Mini](https://www.adafruit.com/product/3571). Several cheaper options exist, but they may be more difficult to get working. You can find several alternatives on the [nRFMicro Wiki](https://github.com/joric/nrfmicro/wiki/Bootloader). NumBLE uses the same module as nRFMicro, so most of the instructions there apply to NumBLE as well. The main difference is that NumBLE has pads for a Tag-Connect cable, which has much smaller and more tightly spaced pads than the 0.1" pads on the nRFMicro.
+
+The supports a 6-pin Tag-Connect TC2030 no-legs cable. The [cable with 10-pin micro-connector for Cortex processors](https://www.tag-connect.com/product/tc2030-ctx-nl-6-pin-no-legs-cable-with-10-pin-micro-connector-for-cortex-processors) fits the J-Link EDU Mini. If you don't want to buy an expensive cable, you can try holding wires against (or temporarily soldering them to) the SWD and SWC pins on the nRF52840 module.
+
+Download the "numble_bootloader-*.hex" file from the [latest release](https://github.com/joelspadin/NumBLE/releases/latest), then flash it to your NumBLE board using the programmer.
+
+If you have a J-Link, you can use the programmer from Nordic's [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-desktop) tool:
+
+1. Connect the J-Link to the NumBLE board.
+2. Open nRF Connect Programmer.
+3. Use the drop down menu at the top left to select the device.
+4. Click "Add HEX file" at the top right and select the bootloader file.
+5. Click "Erase & write".
+
+You can also use the [nRF Command Line Tools](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Command-Line-Tools):
+
+```bash
+nrfjprog -f nrf52 --program numble_bootloader-0.4.1-42-g881dac1-dirty_nosd.hex --sectorerase
+```
+
+## Flashing the Firmware
+
+Download the "numble-zmk.uf2" file from the [latest release](https://github.com/joelspadin/NumBLE/releases/latest), or build your own firmware. To flash the firmware to NumBLE:
+
+1. Connect the NumBLE board to your PC with a USB cable.
+2. Remove the top of the case to expose the reset button, and quickly double tap the button. You should now see a new "NumBLE" USB storage device appear on your PC.
+3. Copy the .uf2 file and paste it to the root of the USB storage device.
+
+If you see the file copy get very close to completion and then fail, that is normal. Flashing was successful, but the bootloader simply rebooted into the new firmware before telling the PC that the copy was done.
