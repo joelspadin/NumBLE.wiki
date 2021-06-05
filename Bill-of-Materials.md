@@ -67,9 +67,3 @@ As above, the links here are to parts that work, but you will likely be able to 
 | Super glue, epoxy, or other adhesive                               |       |
 
 Depending on the weight of your plate material and case material, you may not need to use all 18 magnets to securely hold the case together.
-
-## Tools
-
-You will need a programmer so you can flash the bootloader onto the nRF module. IMO, the easiest programmer to use is a J-Link such the [SEGGER J-Link EDU Mini](https://www.adafruit.com/product/3571). Several cheaper options exist, but they may be more difficult to get working. You can find several alternatives on the [nRFMicro Wiki](https://github.com/joric/nrfmicro/wiki/Bootloader).
-
-The PCB has a connector for a Tag-Connect TC2030 no-legs cable. The [cable with 10-pin micro-connector for Cortex processors](https://www.tag-connect.com/product/tc2030-ctx-nl-6-pin-no-legs-cable-with-10-pin-micro-connector-for-cortex-processors) fits the J-Link EDU Mini. If you don't want to buy an expensive cable, you can try holding wires against (or temporarily soldering them to) the SWD and SWC pins on the nRF52840 module.
