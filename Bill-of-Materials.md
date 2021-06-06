@@ -54,6 +54,8 @@ As above, the links here are to parts that work, but you will likely be able to 
 
 | Description                                                        | Qty   | Link
 | ------------------------------------------------------------------ | ----- | ----
+| MX style switches                                                  | 21-24 |
+| 2U plate mount stabilizers                                         | 0-3   |
 | Li-Po battery, maximum dimensions 39 x 70 x 6 mm                   | 1     | [Adafruit](https://www.adafruit.com/product/258)
 | Neodymium magnet, 1/16" thick, 3/16" diameter                      | 10-18 | [McMaster-Carr](https://www.mcmaster.com/5862K139/)
 | Heat set insert, M3, 4 mm outer diameter, 3-4 mm length            | 4     | [Adafruit](https://www.adafruit.com/product/4256)
@@ -63,5 +65,7 @@ As above, the links here are to parts that work, but you will likely be able to 
 | Case top (3D printed)                                              | 1     | [STL File](https://github.com/joelspadin/NumBLE/blob/main/case/Case%20Top.stl)
 | Case bottom (3D printed)                                           | 1     | [STL File](https://github.com/joelspadin/NumBLE/blob/main/case/Case%20Bottom.stl)
 | Super glue, epoxy, or other adhesive                               |       |
+
+The 21-key layout uses 3 stabilizers. The 22-key layout uses 2. The 24-key layout does not use any.
 
 Depending on the weight of your plate material and case material, you may not need to use all 18 magnets to securely hold the case together.
