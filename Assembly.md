@@ -18,4 +18,36 @@ The [releases page](https://github.com/joelspadin/NumBLE/releases/latest) has ST
 
 ## Assembly
 
-TODO
+### Case Top
+
+Glue magnets into the shallow holes. Make sure all the magnets are oriented the same direction. Depending on your plate material and infill settings, you may not need to use all nine magnets.
+
+![Top assembly](https://github.com/joelspadin/NumBLE/raw/main/case/renders/Assembly-Top.gif)
+
+### Case Bottom
+
+1. Using a soldering iron set to low heat, press heat set inserts into the four, deep holes in the case bottom. (You can buy special tips like [this one for Hakko irons](https://www.adafruit.com/product/4239) to make this easier.)
+2. Glue magnets into the shallow holes. Make sure the magnets are oriented so the top and bottom attract each other. The two halves of the case should now snap together.
+
+![Bottom assembly](https://github.com/joelspadin/NumBLE/raw/main/case/renders/Assembly-Bottom.gif)
+
+3. Flip the case over and attach the bumpons.
+
+![Bumpon assembly](https://github.com/joelspadin/NumBLE/raw/main/case/renders/Assembly-Bumpons.gif)
+
+### PCB, Plate, and Switches
+
+1. If using the 21 or 22-key layouts, attach 2U stabilizers to the PCB.
+2. Place the plate over the PCB.
+3. Place switches into the plate and PCB.
+4. If not using hot-swap sockets, solder the switches into the PCB.
+
+![PCB, plate, and switch assembly](https://github.com/joelspadin/NumBLE/raw/main/case/renders/Assembly-Switches.gif)
+
+### Final Assembly
+
+1. Connect the battery to the PCB, then place the battery in the battery compartment. You can tape the battery to the case or place some foam between the battery and PCB to keep the battery from moving around.
+2. Align the plate to the threaded inserts in the case bottom and bolt them together.
+3. Add the case top.
+
+![Final assembly](https://github.com/joelspadin/NumBLE/raw/main/case/renders/Assembly-Final.gif)
