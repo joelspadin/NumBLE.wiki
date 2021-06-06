@@ -8,10 +8,10 @@ This is a DIY project and is not currently sold anywhere. See below for instruct
 
 NumBLE uses many small, surface-mount parts which can be difficult to solder. It is probably not a good project for a beginner.
 
-Check the [Bill of Material page](../Bill-of-Materials) for a list of parts you'll need.
+Check the [Bill of Material page](Bill-of-Materials) for a list of parts you'll need.
 
-The [Assembly page](../Assembly) shows you how to put it together.
+The [Assembly page](Assembly) shows you how to put it together.
 
 ## Software
 
-Once you have it built, check the [Software page](../Software) for instructions on flashing the bootloader and firmware.
+Once you have it built, check the [Software page](Software) for instructions on flashing the bootloader and firmware.
