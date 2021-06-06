@@ -55,4 +55,16 @@ To customize the keymap:
     git checkout -b my-keymap
     ```
 4. Copy [numble.keymap](https://github.com/joelspadin/NumBLE/blob/main/zmk-config/boards/arm/numble/numble.keymap) into the `zmk-config` folder.
-5.  
+5. Create an empty text file named `numble.conf` in the `zmk-config` folder.
+6. Edit your copy of the keymap. See [ZMK's documentation](https://zmkfirmware.dev/docs) for more information.
+7. Commit your changes:
+    ```bash
+    git add .
+    git commit
+    ```
+8. Push your changes back to GitHub:
+    ```bash
+    git push
+    ```
+
+GitHub will automatically build the new firmware for you. You can check the status of the build and download the results from the "Actions" tab at the top of your repo page.
