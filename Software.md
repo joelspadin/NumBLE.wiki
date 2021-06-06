@@ -31,3 +31,28 @@ Download the "numble-zmk.uf2" file from the [latest release](https://github.com/
 3. Copy the .uf2 file and paste it to the root of the USB storage device.
 
 If you see the file copy get very close to completion and then fail, that is normal. Flashing was successful, but the bootloader simply rebooted into the new firmware before telling the PC that the copy was done.
+
+## Customizing the Firmware
+
+This is the default keymap:
+
+![Default keymap](https://github.com/joelspadin/NumBLE/raw/main/case/renders/keyboard-layout.png)
+
+| Fn Key | Description 
+| ------ | -----------
+| Bootld | Reset to bootloader
+| Unpair | Clears the current Bluetooth profile
+| BT#    | Selects Bluetooth profile #
+| BT     | When connected to USB and Bluetooth, prefer Bluetooth
+| USB    | When connected to USB and Bluetooth, prefer USB
+
+To customize the keymap:
+
+1. [Fork this repo](https://github.com/joelspadin/NumBLE/fork).
+2. Clone the repo to your PC.
+3. Optionally create and checkout a new branch. This will make it easier to pull in any improvements I make by syncing your `main` branch with upstream and merging that into your branch. For example:
+    ```bash
+    git checkout -b my-keymap
+    ```
+4. Copy [numble.keymap](https://github.com/joelspadin/NumBLE/blob/main/zmk-config/boards/arm/numble/numble.keymap) into the `zmk-config` folder.
+5.  
