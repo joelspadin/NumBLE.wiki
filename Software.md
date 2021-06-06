@@ -99,3 +99,14 @@ Change it according to which layout you want:
 | 24-key | `zmk,matrix_transform = &transform_macropad;`
 
 Then, fill in the gaps in the `bindings` arrays for the extra keys.
+
+### Bluetooth Profiles
+
+By default, ZMK supports 5 Bluetooth profiles, and pressing `Fn+#` for 6-9 will do nothing. To increase or decrease the number of profiles, add the following to your `numble.conf` file (replacing `9` with the number you want):
+
+```ini
+CONFIG_BT_MAX_CONN=9
+CONFIG_BT_MAX_PAIRED=9
+```
+
+See [ZMK's Bluetooth documentation](https://zmkfirmware.dev/docs/behaviors/bluetooth#bluetooth-pairing-and-profiles) for more information on how profiles and pairing work.
