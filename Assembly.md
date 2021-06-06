@@ -1,12 +1,20 @@
 ## Parts
 
-See the [Bill of Materials](Bill-of-Materials) page for a list of required hardware.
+See the [Bill of Materials](Bill-of-Materials) page for a list of required parts and hardware.
 
 The [releases page](https://github.com/joelspadin/NumBLE/releases/latest) has a "gerber.zip" file that you can send to the PCB fab of your choice to manufacture the PCB. If you want to add the optional fuel gauge, you should also order a stencil for the bottom of the PCB. (Note that the fuel gauge has an underside pad which requires a hot air gun, reflow oven, or hot plate to solder.)
 
 ## PCB
 
-Download the "interactive-bom.html" file from the [latest release](https://github.com/joelspadin/NumBLE/releases/latest). This shows all the parts and where to solder them to the PCB. You will probably want to solder the entire bottom side before adding the few components on the top.
+You will need the following tools:
+
+* Soldering iron and solder
+* Solder wick (for removing solder when you inevitably bridge pins on the USB connector)
+* Tweezers (for holding small parts in place)
+
+I also highly recommend using a microscope, since it makes soldering small parts much easier, and it is difficult to determine the correct orientation for some parts otherwise. I use an [AmScope SM-4NTP](https://www.amscope.com/7x-45x-simul-focal-stereo-lockable-zoom-microscope-on-dual-arm-boom-stand.html) with [Barlow lens](https://www.amscope.com/0-7x-barlow-lens-for-sm-stereo-microscopes-48mm.html) and [LED ring light](https://www.amscope.com/white-adjustable-144-led-ring-light-illuminator-for-stereo-microscope-camera.html). It is massive and overkill unless you solder lots of things. There are many [less expensive options](https://www.amscope.com/10x-20x-led-binocular-stereo-microscope-boom-arm-with-gooseneck-light.html) available.
+
+Download the "interactive-bom.html" file from the [latest release](https://github.com/joelspadin/NumBLE/releases/latest). This shows all the parts and where to solder them to the PCB. If you don't have a PCB holder, you should solder the entire bottom side before adding the few components on the top.
 
 ## Plate
 
@@ -14,7 +22,7 @@ The [releases page](https://github.com/joelspadin/NumBLE/releases/latest) has a 
 
 ## Case
 
-The [releases page](https://github.com/joelspadin/NumBLE/releases/latest) has STL files for the top and bottom halves of the case. 3D print them.
+The [releases page](https://github.com/joelspadin/NumBLE/releases/latest) has STL files for the top and bottom halves of the case. 3D print them in your material of choice.
 
 ## Assembly
 
