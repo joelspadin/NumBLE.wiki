@@ -22,6 +22,8 @@ You can also use the [nRF Command Line Tools](https://www.nordicsemi.com/Softwar
 nrfjprog -f nrf52 --program numble_bootloader-0.4.1-42-g881dac1-dirty_nosd.hex --sectorerase
 ```
 
+Once you have a working bootloader, you can use [adafruit-nrfutil](https://github.com/adafruit/Adafruit_nRF52_nrfutil) to flash bootloader updates with DFU over USB instead of using a hardware programmer.
+
 ## Flashing the Firmware
 
 Download the "numble-zmk.uf2" file from the [latest release](https://github.com/joelspadin/NumBLE/releases/latest), or build your own firmware. To flash the firmware to NumBLE:
