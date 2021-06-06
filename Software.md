@@ -68,3 +68,32 @@ To customize the keymap:
     ```
 
 GitHub will automatically build the new firmware for you. You can check the status of the build and download the results from the "Actions" tab at the top of your repo page.
+
+### Encoder
+
+To enable the encoder, add the following to your `numble.conf` file:
+
+```ini
+CONFIG_EC11=y
+CONFIG_EC11_TRIGGER_GLOBAL_THREAD=y
+```
+
+Then open your `numble.keymap` file and uncomment the blocks of text below the `// Uncomment to enable the encoder.` comments.
+
+### Layouts
+
+The default keymap uses the 21-key layout. To use the 22 or 24-key layouts, open your `numble.keymap` file and look for the following line:
+
+```
+zmk,matrix_transform = &transform_numpad_21;
+```
+
+Change it according to which layout you want:
+
+| Layout | Transform
+| ------ | ---------
+| 21-key | `zmk,matrix_transform = &transform_numpad_21;`
+| 22-key | `zmk,matrix_transform = &transform_numpad_22;`
+| 24-key | `zmk,matrix_transform = &transform_macropad;`
+
+Then, fill in the gaps in the `bindings` arrays for the extra keys.
