@@ -22,6 +22,12 @@ You can also use the [nRF Command Line Tools](https://www.nordicsemi.com/Softwar
 nrfjprog -f nrf52 --program numble_bootloader-0.4.1-42-g881dac1-dirty_nosd.hex --sectorerase
 ```
 
+If that fails, the module might be write protected. Try running this command, then the previous one again:
+
+```bash
+nrfjprog --recover --log
+```
+
 Once you have a working bootloader, you can use [adafruit-nrfutil](https://github.com/adafruit/Adafruit_nRF52_nrfutil) to flash bootloader updates with DFU over USB instead of using a hardware programmer.
 
 ## Flashing the Firmware
