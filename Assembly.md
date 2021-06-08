@@ -61,7 +61,8 @@ Glue magnets into the shallow holes. Make sure all the magnets are oriented the 
 ### Final Assembly
 
 1. Connect the battery to the PCB, then place the battery in the battery compartment. You can tape the battery to the case or place some foam between the battery and PCB to keep the battery from moving around.
-2. Align the plate to the threaded inserts in the case bottom and bolt them together.
-3. Add the case top.
+2. Place the plate onto the case bottom. The USB port sticks out a bit, so you will need put that side in first.
+3. Align the plate to the threaded inserts in the case bottom and bolt them together.
+4. Add the case top.
 
 ![Final assembly](https://github.com/joelspadin/NumBLE/raw/main/case/renders/Assembly-Final.gif)
