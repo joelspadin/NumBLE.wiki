@@ -41,7 +41,7 @@ Glue magnets into the shallow holes. Make sure all the magnets are oriented the 
 ### Case Bottom
 
 1. Using a soldering iron set to low heat, press heat set inserts into the four, deep holes in the case bottom. (You can buy special tips like [this one for Hakko irons](https://www.adafruit.com/product/4239) to make this easier.)
-2. Glue magnets into the shallow holes. Make sure the magnets are oriented so the top and bottom attract each other. The two halves of the case should now snap together.
+2. Glue magnets into the shallow holes. Make sure the magnets are oriented so the two halves of the case attract each other.
 
 ![Bottom assembly](https://github.com/joelspadin/NumBLE/raw/main/case/renders/Assembly-Bottom.gif)
 
